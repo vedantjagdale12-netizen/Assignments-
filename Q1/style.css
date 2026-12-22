@@ -1,0 +1,146 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f6ff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+}
+
+/* Main Counter Box */
+
+.counter-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border: 1px solid #dce5f0;
+}
+
+h1 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: black;
+}
+
+.icon {
+    color: #1765c5;
+    margin-right: 10px;
+}
+
+/* Counter Display */
+
+.counter-display {
+    background-color: #ededf0;
+    height: 100px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    gap: 12px;
+}
+
+button {
+    flex: 1;
+    padding: 13px 5px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.decrement {
+    background-color: #d52d20;
+}
+
+.increment {
+    background-color: #248b35;
+}
+
+.reset {
+    background-color: #737575;
+}
+
+/* Statistics Cards */
+
+.statistics {
+    display: flex;
+    gap: 18px;
+    margin-top: 45px;
+}
+
+.stat-card {
+    flex: 1;
+    background-color: white;
+    padding: 15px 5px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e0e5ec;
+}
+
+.stat-card h2 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.stat-card p {
+    font-size: 14px;
+}
+
+.positive {
+    color: green;
+}
+
+.negative {
+    color: #c52222;
+}
+
+/* Responsive Design */
+
+@media (max-width: 500px) {
+
+    h1 {
+        font-size: 21px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .statistics {
+        gap: 8px;
+    }
+
+    .stat-card h2 {
+        font-size: 27px;
+    }
+
+    .stat-card p {
+        font-size: 11px;
+    }
+}
